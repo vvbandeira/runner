@@ -344,7 +344,7 @@ namespace GitHub.Runner.Worker.Handlers
                     }
                 }
 
-                exportStanzas += $"export PATH={prepend}{pathSuffix};";
+                exportStanzas += $"export PATH={prepend}{Path.PathSeparator}{pathSuffix};";
 
                 input.Writer.TryWrite(exportStanzas+contents);
 

@@ -171,7 +171,7 @@ namespace GitHub.Runner.Worker.Handlers
                     exportStanzas += exportStr;
                 }
 
-                exportStanzas += $" PATH={prepend}{pathSuffix}";
+                exportStanzas += $" PATH={prepend}{Path.PathSeparator}{pathSuffix}";
 
                 var initCmd = $"### START ###\n";
                 if (actionName.StartsWith("actions/upload-artifact")) {
